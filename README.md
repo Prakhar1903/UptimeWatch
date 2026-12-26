@@ -2,6 +2,8 @@
 
 UptimeWatch monitors service URLs and records outages and recoveries. The local app has three processes: the Express API and checker, the React dashboard, and an independent Express demo target.
 
+**[Watch the UptimeWatch demo (3:17)](https://drive.google.com/file/d/1FgdQ5u1eMtGWYmHnsl5W_sj5_MKpMmWt/view?usp=sharing)** — Follow a live outage from the first failed check through recovery and incident resolution.
+
 ## Features
 
 - Sign up, sign in and manage a private list of URLs. Each owner can edit, pause, resume or delete a service.
